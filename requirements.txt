@@ -1,0 +1,7 @@
+customtkinter
+opencv-python
+pandas
+numpy
+face_recognition
+Pillow
+openpyxl
